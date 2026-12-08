@@ -11,9 +11,27 @@
 |      4      | 7.0.x - 7.3.x | 29/09/2020 | `Dừng hỗ trợ` |
 |      3      |      5.6      | 18/09/2019 | `Dừng hỗ trợ` |
 
+### version 8.7.3 - 08.12.2026
+
+<span class="badge text-bg-green">Add</span> Filter `theme_social_fields` giờ áp dụng cho cả trang cấu hình mạng xã hội, nên theme và plugin có thể thêm mạng xã hội mới từ một chỗ.
+
+<span class="badge text-bg-blue">Update</span> Cập nhật các thư viện nền (Illuminate, Symfony) lên bản vá mới nhất trong cùng dòng phiên bản.
+
+<span class="badge text-bg-blue">Update</span> Tăng cường bảo vệ tài khoản và xử lý dữ liệu gửi lên.
+
+<span class="badge text-bg-blue">Update</span> Khi có lỗi, ajax và API trả về JSON với đúng mã HTTP để phía giao diện dễ xử lý.
+
+<span class="badge text-bg-blue">Update</span> Trình dựng trang lưu ảnh theo đường dẫn tương đối ở mọi vị trí, thuận tiện khi đổi tên miền. Trang đã dựng từ trước cần bấm Xuất bản lại để áp dụng.
+
+<span class="badge text-bg-red">Fix</span> Đổi tên miền hoặc chuyển hosting xong, cấu hình và ngôn ngữ tự nhận theo nơi mới mà không cần xoá cache bằng tay.
+
+<span class="badge text-bg-red">Fix</span> Element nội dung trang hiển thị đúng bài soạn trong quản trị khi đặt trong bố cục trang. Hãy cập nhật thêm element này từ kho element.
+
+<span class="badge text-bg-red">Fix</span> Tuỳ chọn khoảng cách giữa các thẻ ở trang chi tiết bài viết có tác dụng trên cả máy tính và điện thoại.
+
 ### version 8.7.2 - 23.11.2026
 
-<span class="badge text-bg-blue">Update</span> Cập nhật các thư viện nền (Illuminate, Guzzle, Symfony HTTP, phpseclib, Dompdf, PhpSpreadsheet, Flysystem) lên bản vá bảo mật mới nhất trong cùng dòng phiên bản. Theme và plugin không cần sửa gì.
+<span class="badge text-bg-blue">Update</span> Cập nhật các thư viện nền (Illuminate, Guzzle, Symfony HTTP, phpseclib, Dompdf, PhpSpreadsheet, Flysystem) lên bản vá bảo mật mới nhất trong cùng dòng phiên bản
 
 <span class="badge text-bg-blue">Update</span> Phiên đăng nhập dùng cấu hình mã phiên mặc định của PHP 8.4 trở lên.
 
