@@ -15,6 +15,8 @@
 
 <span class="badge text-bg-green">Add</span> `DB::afterCommit()` dùng được để chạy việc sau khi giao dịch database hoàn tất, và `Model::flushColumnCache()` để làm mới danh sách cột sau khi thêm cột mới.
 
+<span class="badge text-bg-green">Add</span> Filter `theme_social_fields` giờ áp dụng cho cả trang cấu hình mạng xã hội, nên theme và plugin có thể thêm mạng xã hội mới từ một chỗ.
+
 <span class="badge text-bg-blue">Update</span> Đăng nhập nhân viên hỗ trợ từ CRM chuyển sang cơ chế uỷ quyền của CRM, không còn gõ mật khẩu CRM trên site khách. Tài khoản hỗ trợ tự đăng xuất khi nhân viên không còn phụ trách site.
 
 <span class="badge text-bg-blue">Update</span> Xử lý lỗi rõ ràng hơn: cảnh báo PHP có thể bắt bằng `try/catch`, log ghi kèm vết của lỗi gốc, và `response()->error()` nhận trực tiếp một exception. Muốn trả mã HTTP 4xx từ exception thì dùng exception HTTP của Symfony; mã tự đặt bằng `getCode()` sẽ được trả về 500.
@@ -25,17 +27,7 @@
 
 <span class="badge text-bg-blue">Update</span> Kiểm tra dữ liệu (validate) bỏ qua ô để trống khi trường không bắt buộc, và báo lỗi bình thường thay vì dừng trang khi nhận dữ liệu sai kiểu.
 
-<span class="badge text-bg-red">Fix</span> Danh sách tỉnh, phường xã luôn có dữ liệu và được làm mới định kỳ, kể cả sau khi dịch vụ địa chỉ tạm gián đoạn.
-
-<span class="badge text-bg-red">Fix</span> Trình dựng trang giữ nguyên cấu hình của element khi plugin chứa element đó đang tắt, và xoá một bố cục phụ không ảnh hưởng tới bố cục mặc định.
-
-<span class="badge text-bg-red">Fix</span> Bài viết và danh mục dựng bằng trình dựng trang hiển thị đúng ngoài site; trang chi tiết sản phẩm luôn tìm được bố cục mặc định.
-
-<span class="badge text-bg-red">Fix</span> Tuỳ chọn hệ thống, metadata và quyền của tài khoản luôn đọc đúng giá trị mới nhất sau khi lưu.
-
-### version 8.7.3 - 08.12.2026
-
-<span class="badge text-bg-green">Add</span> Filter `theme_social_fields` giờ áp dụng cho cả trang cấu hình mạng xã hội, nên theme và plugin có thể thêm mạng xã hội mới từ một chỗ.
+<span class="badge text-bg-blue">Update</span> Cải tiến trình dựng trang, giảm reload khi chỉnh sửa.
 
 <span class="badge text-bg-blue">Update</span> Cập nhật các thư viện nền (Illuminate, Symfony) lên bản vá mới nhất trong cùng dòng phiên bản.
 
@@ -44,6 +36,14 @@
 <span class="badge text-bg-blue">Update</span> Khi có lỗi, ajax và API trả về JSON với đúng mã HTTP để phía giao diện dễ xử lý.
 
 <span class="badge text-bg-blue">Update</span> Trình dựng trang lưu ảnh theo đường dẫn tương đối ở mọi vị trí, thuận tiện khi đổi tên miền. Trang đã dựng từ trước cần bấm Xuất bản lại để áp dụng.
+
+<span class="badge text-bg-red">Fix</span> Danh sách tỉnh, phường xã luôn có dữ liệu và được làm mới định kỳ, kể cả sau khi dịch vụ địa chỉ tạm gián đoạn.
+
+<span class="badge text-bg-red">Fix</span> Trình dựng trang giữ nguyên cấu hình của element khi plugin chứa element đó đang tắt, và xoá một bố cục phụ không ảnh hưởng tới bố cục mặc định.
+
+<span class="badge text-bg-red">Fix</span> Bài viết và danh mục dựng bằng trình dựng trang hiển thị đúng ngoài site; trang chi tiết sản phẩm luôn tìm được bố cục mặc định.
+
+<span class="badge text-bg-red">Fix</span> Tuỳ chọn hệ thống, metadata và quyền của tài khoản luôn đọc đúng giá trị mới nhất sau khi lưu.
 
 <span class="badge text-bg-red">Fix</span> Đổi tên miền hoặc chuyển hosting xong, cấu hình và ngôn ngữ tự nhận theo nơi mới mà không cần xoá cache bằng tay.
 
